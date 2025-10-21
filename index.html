@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'DM Sans', sans-serif;
+            z-index: 2;
+           
+        }
+        body {
+            margin: 0;
+        }
+        .header {
+            display: flex;
+           background: #EFEFEF; 
+           height: 100px;
+           justify-content: space-between;
+           padding-left: 40px;
+           padding-right: 40px;
+           position: sticky;
+            top: 0;
+            z-index: 3;
+            border-bottom: 2px solid rgb(193, 193, 193);
+        }
+        .sw {
+            display: inline;
+            font-family: 'Roboto', sans-serif;
+            margin-left: 10px;
+        }
+        .fa-house {
+            font-size: 50px;
+        }
+        .h1 {
+        align-items: stretch;
+        display: flex;
+        align-items: center;
+        }
+        .h2 {
+            display: flex;
+            justify-content: space-between;
+            width: 350px;
+            justify-self: center;
+        }
+        .item {
+            font-family: sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 25%;
+            font-size: 17px;
+        }
+        .item:hover {
+            background: white;
+        }
+        .h3 {
+            display: flex;
+            align-items: center;
+            align-items: stretch;
+            padding: 23px;
+            justify-content: space-between;
+            width: 220px;
+
+        }
+        .fa-facebook-f, .fa-twitter, .fa-instagram {
+            font-size: 23px;
+        }
+        .h3child {
+            border-radius: 10px;
+            background: white;
+            width: 30%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .b1 {
+            position: relative;
+            height: 550px;
+            width: 100%;
+            background-image: url(https://mobirise.com/extensions/softwarem4/software-app/assets/images/background1.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            overflow: hidden;
+        }
+        .b11 {
+            position: relative;
+            top: 130px;
+            left: 220px;
+            font-size: 21px;
+            height: 10px;
+            color: white;
+        }
+        .b12 {
+            position: relative;
+            top: 130px;
+            left: 220px;
+            font-size: 25px;
+            height: 90px;
+            color: white;
+        }
+        .b13 {
+            position: relative;
+            top: 130px;
+            left: 220px;
+            font-size: 21px;
+            color: #F7D9C4;
+        }
+        .b14 {
+            position: relative;
+            top: 170px;
+            left: 220px;
+            display: flex;
+            align-items: stretch;
+            height: 65px;
+            width: 400px;
+            justify-content: space-between;
+        }
+        .b141 {
+            border-radius: 5px;
+            background: #F7D9C4;
+            display: flex;
+            align-items: center ;
+            justify-content: center;
+            width: 48%;
+        }
+        .h3child:hover {
+            background: orange;
+            color: white;
+        }
+        .b142 {
+            border-radius: 5px;
+            background: transparent;
+            display: flex;
+            align-items: center ;
+            justify-content: center;
+            width: 48%;
+            color: white;
+            border: 2px solid #474747;
+        }
+        .b141:hover {
+            background: white;
+        }
+        .b142:hover {
+            background: #F7D9C4;
+            color: black;
+        }
+        .b10 {
+            height: 550px;
+            width: 100%;
+            background: #000000ad;
+            position: absolute;
+        }
+        .b2 {
+            display: flex;
+            width: 100%;
+            height: 680px;
+            padding-left: 200px;
+            padding-right: 200px;
+            padding-top: 100px;
+            align-items: stretch;
+            background: #EFEFEF;
+            justify-content: space-between;
+        }
+        .b21 {
+            width: 43%;
+            border-radius: 10px;
+            background-image: url(https://mobirise.com/extensions/softwarem4/software-app/assets/images/features1.jpg);
+            background-size: cover;
+        }
+        .b22 {
+            width: 50%;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .b22it1, .b22it2, .b22it3, .b22it4, .b22it5 {
+            width: 100%;
+            height: 12%;
+            display: flex;
+            align-items: center;
+            font-size: 19px;
+            
+        }
+        .b22it2 {
+            height: 28%;
+        }
+        .b22it3 {
+            height: 22%;
+            display: flex;
+            justify-content: space-between;
+            width: 85%;
+            align-items: stretch;
+        }
+        .b22it2 {
+            font-size: 30px;
+        }
+        .b22it1, .b22it4 {
+           color: #777777;
+        }
+        .b22it31 {
+            background: white;
+            border-radius: 5px;
+            width: 30%;
+            display: flex;
+            flex-wrap: wrap;
+
+        }
+        .b22it5 {
+            height: 10%;
+            width: 30%;
+            border-radius: 5px;
+            background: #F7D9C4;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+        }
+        .ic2 {
+            width: 100%;
+            height: 60%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: orange;
+            font-size: 35px;
+        }
+        .op {
+            height: 40%;
+            width: 100%;
+            text-align: center;
+            font-size: 16px;
+        }
+        .b22it5:hover {
+            background: white;
+        }
+        .b22it31:hover {
+            background: rgb(235, 232, 232);
+        }
+        .b3 {
+            width: 100%;
+            height: 600px;
+            background: #EFEFEF;
+            padding-top: 100px;
+            padding-left: 200px;
+            padding-right: 200px;
+            display: flex;
+            flex-wrap: wrap;
+            position: relative;
+        }
+        .b31 {
+            width: 100%;
+            height: 385px;
+            border-radius: 10px;
+            background: white;
+            padding-top: 70px;
+            padding-left: 70px;
+            margin-top: 50px;
+            margin-bottom: 10px;
+        }
+        .b311 {
+            color: #77797B;
+        }
+        .b312 {
+            font-size: 50px;
+        }
+        .b32 {
+            position: absolute;
+            right: 300px;
+            height: 450px;
+            border-radius: 10px;
+            width: 300px;
+            background-image: url(https://mobirise.com/extensions/softwarem4/software-app/assets/images/features2.jpg);
+            background-size: cover;
+
+        }
+        .b33 {
+            width: 500px;
+            height: 64px;
+            position: absolute;
+            bottom: 0;
+            right: 202px;
+            z-index: 5;
+            background: #EFEFEF;
+        }
+
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="h1"><i class="fa-solid fa-house"></i><h2 class="sw">SoftwareM4</h2></div>
+        <div class="h2">
+            <div class="item">Home</div>
+            <div class="item">About</div>
+            <div class="item">Services</div>
+            <div class="item">Contact</div>
+        </div>
+        <div class="h3">
+            <div class="h3child"><i class="fa-brands fa-facebook-f"></i></div>
+            <div class="h3child"><i class="fa-brands fa-twitter"></i></div>
+            <div class="h3child"><i class="fa-brands fa-instagram"></i></div>
+        </div>
+
+    </header>
+    <div class="b1">
+        <div class="b10"></div>
+        <div class="b11"><b>Developer Company</b></div>
+        <div class="b12"><h1><b>Software App</b></h1></div>
+        <div class="b13">Lorem ipsum dolor sit amet consectetur adipisicing elit.<br> Eius, eos ex, corrupti accusantium molestiae iusto similique </div>
+        <div class="b14">
+            <div class="b141"><b>Our Services</b></div>
+            <div class="b142"><b>Learn More</b></div>
+        
+    </div>
+    </div>
+    <div class="b2">
+        <div class="b21"></div>
+        <div class="b22">
+            <div class="b22it1"><b>Core Features</b></div>
+            <div class="b22it2"><h1>Best Business<br>Software Solution</h1></div>
+            <div class="b22it3">
+                <div class="b22it31">
+                    <div class="ic2"><i class="fa-solid fa-palette"></i></div>
+                    <div class="op"><b>Design</b></div>
+                </div>
+                <div class="b22it31">
+                    <div class="ic2"><i class="fa-solid fa-hand-point-up"></i></div>
+                    <div class="op"><b>Usage</b></div>
+                </div>
+                <div class="b22it31">
+                    <div class="ic2"><i class="fa-solid fa-user-group"></i></div>
+                    <div class="op"><b>Testing</b></div>
+                </div>
+            </div>
+            <div class="b22it4">Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br> Accumsan porttitor egestas fermentum nulla.</div>
+            <div class="b22it5"><b>Read More</b></div>
+        </div>
+    </div>
+    <div class="b3">
+        <div class="b31">
+        <b class="b311">App Download</b>
+        <br>
+        <h1 class="b312"><b>You can control<br> direct from your<br> mobile.</b></h1>    
+        </div>
+        <div class="b32"></div>
+        <div class="b33"></div>
+    </div>
+</body>
+</html>
+<!-- <div class="b311"><b>App Download</b></div> -->

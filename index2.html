@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header {
+            box-sizing: border-box;
+            width: 100%;
+            height: 50px;
+            background: #8ED6CA;
+            text-align: center;
+            padding-top: 14px ;
+        }
+        .content {
+            float: left;
+            background: #C8EBF3;
+            width: 60%;
+            height: 60vh;
+            text-align: center;
+            padding-top: 10px ;
+        }
+        .aside {
+            float: right;
+            background: #F6D9CB;
+            width: 40%;
+            height: 60vh;
+            text-align: center;
+            padding-top: 10px ;
+        }
+        .box {
+            text-align: center;
+            padding-top: 15px;
+            background: #F3EFCC;
+            margin-left: 5px;
+            margin-top: 5px;
+            margin-bottom: 5px;
+            width: calc(25% - 5px);
+            height: 100px;
+            display: inline-block;
+        }
+        .box1 {
+            float: left;
+        }
+        .box2 {
+            float: left;
+        }
+        .box3 {
+            float: right;
+        }
+        .box4 {
+            float: right;
+        }
+        .footer {
+            box-sizing: border-box;
+            width: 100%;
+            height: 50px;
+            background: #F0D2F4;
+            text-align: center;
+            padding-top: 14px ;
+            clear: both;
+        }
+        @media screen and (max-width: 480px) {
+            .header {
+                display: none;
+            }
+            .content {
+                float: none;
+                display: block;
+                width: 100%;
+            }
+            .aside {
+                float: none;
+                display: block;
+                width: 100%;
+            }
+            .box1, .box2, .box3, .box4 {
+                width: calc(50% - 10px);
+                margin: 5px;
+            }
+
+        }
+        @media screen and (max-width: 320px) {
+            .header {
+                display: block;
+            }
+            .content {
+                float: none;
+                display: block;
+                width: 100%;
+            }
+            .aside {
+                float: none;
+                display: block;
+                width: 100%;
+            }
+            .box1, .box2, .box3, .box4 {
+                width: 100%;
+                margin: 0px;
+                margin-top: 5px;
+            }
+            .box4 {
+                margin-bottom: 5px;
+            }
+            .footer {
+                margin-top: 5px ;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <header class="header">HEADER</header>
+    <div class="content ">CONTENT</div>
+    <div class="aside">ASIDE</div>
+    <div class="box box1">Box 1</div>
+    <div class="box box2">Box 2</div>
+    <div class="box box3">Box 3</div>
+    <div class="box box4">Box 4</div>
+    <footer class="footer">FOOTER</footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html {
+            box-sizing: border-box;
+            margin: 0;
+        }
+        .header {
+            background-color: #7DC1B7;
+            text-align: center;
+            padding: 20px;
+        }
+        .content1 {
+            display:flex;
+            align-items: stretch;
+            height: 200px;
+        }
+        .content {
+            width: 70%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #C8EBF3;
+        }
+        .aside {
+            width: 30%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #F6D9CB;
+        }
+        .content2 {
+            display: flex;
+            align-items: stretch;
+            width: 100%;
+            height: 120px;
+            justify-content: space-between;
+            margin-top: 10px ;
+            margin-bottom: 10px ;
+        }
+        .box {
+            width: 24%;
+            background: #F3EFCC ;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        .footer {
+            background: #F0D2F4;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        @media  screen and (max-width: 600px) {
+            .content1 {
+                flex-wrap: wrap;
+            }
+            .content {
+                width: 100%;
+            }
+            .aside {
+                width: 100%;
+            }
+            .content2 {
+                flex-wrap: wrap;
+                align-content: space-evenly;
+                margin: 0;
+                
+            }
+            .box {
+                width: 49%;
+                height: 40%;
+            }
+        }
+        @media screen and (max-width:599px) {
+           .box {
+            width: 100%;
+            height: 20%;
+           }
+           .content2 {
+            height: 300px;
+           }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">HEADER</header>
+    <div class="content1">
+        <div class="content">CONTENT</div>
+        <div class="aside">ASIDE</div>
+    </div>
+    <div class="content2">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+        <div class="box">Box 4</div>
+    </div>
+    <footer class="footer">FOOTER</footer>
+
+</body>
+</html>
